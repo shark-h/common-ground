@@ -705,7 +705,13 @@
   },
   {
    "date": "2026-11-28",
-   "hash": "8e987fc886bfb010868242d28758c68790fd72788f23f1184a28c20133c584c8"
+   "hash": "8e987fc886bfb010868242d28758c68790fd72788f23f1184a28c20133c584c8",
+   "choice": 15,
+   "nonce": "a28b881ad2499e52a9daf61c"
+  },
+  {
+   "date": "2026-11-29",
+   "hash": "378ddb58dd288fabd346abcfe9c09ea873a9b0fc450db34d2d1d5724ce0bbfb7"
   }
  ]
 }
