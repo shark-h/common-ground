@@ -813,7 +813,13 @@
   },
   {
    "date": "2026-12-17",
-   "hash": "d5fa8559a149b33d76fc5e7735bbe01b327d2f2c2fbd58bc6e18cf411e4e3b19"
+   "hash": "d5fa8559a149b33d76fc5e7735bbe01b327d2f2c2fbd58bc6e18cf411e4e3b19",
+   "choice": 21,
+   "nonce": "97df304a6868aa2b18197287"
+  },
+  {
+   "date": "2026-12-18",
+   "hash": "fcfab0ebc04af03fb514a32181825b1f96701c5b1ae452845ec6f8a94841d5a1"
   }
  ]
 }
