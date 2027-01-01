@@ -897,7 +897,13 @@
   },
   {
    "date": "2026-12-31",
-   "hash": "a365d96f26bf0267467702087af52208df139a6a9fa861637b18f8988abb5c24"
+   "hash": "a365d96f26bf0267467702087af52208df139a6a9fa861637b18f8988abb5c24",
+   "choice": 9,
+   "nonce": "e245f99083ddfea470feed29"
+  },
+  {
+   "date": "2027-01-01",
+   "hash": "7a3a2a424c0ad0af8fafbe36a36c5647a54276a7bef96bad720ee46f1ff5d7ff"
   }
  ]
 }
