@@ -903,7 +903,13 @@
   },
   {
    "date": "2027-01-01",
-   "hash": "7a3a2a424c0ad0af8fafbe36a36c5647a54276a7bef96bad720ee46f1ff5d7ff"
+   "hash": "7a3a2a424c0ad0af8fafbe36a36c5647a54276a7bef96bad720ee46f1ff5d7ff",
+   "choice": 8,
+   "nonce": "629d872b61d98f817d846df8"
+  },
+  {
+   "date": "2027-01-02",
+   "hash": "13d90a53b75d526e1ce0af101404d44de47173103455fe68cdc4abcc3f1a7563"
   }
  ]
 }
